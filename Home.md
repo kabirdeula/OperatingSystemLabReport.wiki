@@ -1,1 +1,2 @@
-Welcome to the OperatingSystemLabReport wiki!
+Glad that you found this page.
+Welcome everybody.
