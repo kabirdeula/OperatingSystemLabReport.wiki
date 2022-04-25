@@ -10,7 +10,7 @@ Calculate page fault for following referral pages with frame size = 3.
 
 # Page Fault 02
 
-Calculate page fault for following referal pages with frame size = 3.
+Calculate page fault for following referral pages with frame size = 3.
 
 5, 0, 1, 2, 0, 3, 2, 0, 3, 4, 1, 0, 5, 0, 4, 3, 2, 1, 2, 0, 1
 
