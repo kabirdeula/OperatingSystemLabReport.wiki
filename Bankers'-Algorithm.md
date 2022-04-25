@@ -1,4 +1,4 @@
-# Banker's Algorithm Questions
+# Banker's Algorithm Question 1
 
 1. Assume that there are 5 process P0 through P4 and 4 types of resources. At T0 we have the following system state:
 
